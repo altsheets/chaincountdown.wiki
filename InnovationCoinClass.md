@@ -1,2 +1,3 @@
 CoinClass
---> architecture.html
+
+--> architecture.html#coinclass
