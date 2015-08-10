@@ -1,0 +1,2 @@
+CoinClass
+--> architecture.html
